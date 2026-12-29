@@ -35,7 +35,7 @@ ls -ld /srv/lab-bersama/tkj
 
 
 ## Bukti Tangkapan Layar
-
+![Bukti Uji Lintas Akun dan ls -ld C5](./bukti/04-uji-lintas-akun-c5_2.png)
 *Log teks pendamping tersedia di `./bukti/output.txt`.*
 
 ## Pembacaan Keluaran & Keputusan
