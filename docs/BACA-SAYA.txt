@@ -1,0 +1,4 @@
+ATURAN FOLDER BERSAMA LAB (TKJ, DKV, ANIMASI)
+1. Simpan file di folder jurusan masing-masing (tkj, dkv, animasi).
+2. Pemilik folder dapat mengubah/menghapus; jurusan lain hanya membaca.
+3. Jangan simpan data pribadi, kata sandi, kunci privat, atau token.
