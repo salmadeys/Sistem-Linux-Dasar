@@ -25,7 +25,7 @@ id && df -h /srv/lab-bersama && du -sh /srv/lab-bersama/*
 ```
 
 ## Bukti Tangkapan Layar
-
+![Bukti Perintah Dasar dan Informasi Sistem C3](./bukti/01-system-information_2.png)
 *Log teks pendamping tersedia di `./bukti/output.txt`.*
 
 ## Pembacaan Keluaran & Keputusan
