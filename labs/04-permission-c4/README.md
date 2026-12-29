@@ -30,7 +30,7 @@ Praktik ini bertujuan menerapkan aturan akses agar pemilik folder dapat mengubah
 
 
 2. Tetapkan kepemilikan folder jurusan dan atur mode `755`:
-```
+
    chown -R siswa_tkj:siswa_tkj /srv/lab-bersama/tkj
    chown -R siswa_dkv:siswa_dkv /srv/lab-bersama/dkv
    chown -R siswa_animasi:siswa_animasi /srv/lab-bersama/animasi
