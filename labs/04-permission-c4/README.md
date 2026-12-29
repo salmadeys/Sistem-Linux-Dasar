@@ -31,11 +31,11 @@ Praktik ini bertujuan menerapkan aturan akses agar pemilik folder dapat mengubah
 
 2. Tetapkan kepemilikan folder jurusan dan atur mode `755`:
 
+   ```bash
    chown -R siswa_tkj:siswa_tkj /srv/lab-bersama/tkj
    chown -R siswa_dkv:siswa_dkv /srv/lab-bersama/dkv
    chown -R siswa_animasi:siswa_animasi /srv/lab-bersama/animasi
    chmod 755 /srv/lab-bersama /srv/lab-bersama/{tkj,dkv,animasi,arsip-bersama}
-```
 
 
 3. Buat `BACA-SAYA.txt`, atur mode `644`, lalu verifikasi ulang:
