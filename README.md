@@ -22,10 +22,10 @@ Praktik ini bertujuan:
 ```text
 Sistem-Linux-Dasar/
 ├── README.md
-├── dokumen/
+├── docs/
 │   ├── BACA-SAYA.txt
 │   └── hasil-belajar.md
-├── praktik/
+├── labs/
 │   ├── 01-navigasi-c1/
 │   │   ├── README.md
 │   │   └── bukti/
@@ -57,7 +57,7 @@ Sistem-Linux-Dasar/
 │           ├── .gitkeep
 │           ├── 04-uji-lintas-akun-c5_2.png
 │           └── catatan-praktik.md
-└── skrip/
+└── scripts/
     ├── setup-lab-bersama.sh
     ├── audit-permissions.sh
     ├── test-cross-account.sh
@@ -70,22 +70,22 @@ Sistem-Linux-Dasar/
 
 | Kode | Kemampuan | Direktori Bukti | Artefak Tangkapan Layar | Ringkasan Verifikasi |
 | --- | --- | --- | --- | --- |
-| **C1** | Menavigasi direktori menggunakan terminal | `praktik/01-navigasi-c1/` | `bukti/02-c1-navigasi_2.png` | `pwd` di `/srv/lab-bersama/_kacau_awal` dan `ls -la` menampilkan 4 berkas awal |
-| **C2** | Membuat, menyalin, memindahkan, dan menghapus file/direktori | `praktik/02-struktur-c2/` | `bukti/02-c2-struktur-1_2.png`, `bukti/02-c2-struktur-2_2.png` | Pemisahan ke `tkj`, `dkv`, `animasi`, `arsip-bersama`; `_kacau_awal` dihapus setelah diperiksa |
-| **C3** | Menjalankan perintah Linux dasar sesuai kebutuhan | `praktik/03-perintah-dasar-c3/` | `bukti/01-system-information_2.png` | `id` (`uid=0(root)`), `df -h` (`10G` tersedia), dan `du -sh` (`4.0K` per folder) |
-| **C4** | Membaca dan mengubah permission dasar | `praktik/04-permission-c4/` | `bukti/03-file-management-permissions_2.png` | Kepemilikan akun jurusan, mode `755` pada folder, dan `BACA-SAYA.txt` (`644`, `255` byte) |
-| **C5** | Menjelaskan hasil perintah yang dijalankan | `praktik/05-uji-lintas-akun-c5/` | `bukti/04-uji-lintas-akun-c5_2.png` | `siswa_dkv` dapat membaca `BACA-SAYA.txt` & isi `tkj`, gagal menulis (`Permission denied`), serta `ls -ld` diuraikan |
+| **C1** | Menavigasi direktori menggunakan terminal | `labs/01-navigasi-c1/` | `bukti/02-c1-navigasi_2.png` | `pwd` di `/srv/lab-bersama/_kacau_awal` dan `ls -la` menampilkan 4 berkas awal |
+| **C2** | Membuat, menyalin, memindahkan, dan menghapus file/direktori | `labs/02-struktur-c2/` | `bukti/02-c2-struktur-1_2.png`, `bukti/02-c2-struktur-2_2.png` | Pemisahan ke `tkj`, `dkv`, `animasi`, `arsip-bersama`; `_kacau_awal` dihapus setelah diperiksa |
+| **C3** | Menjalankan perintah Linux dasar sesuai kebutuhan | `labs/03-perintah-dasar-c3/` | `bukti/01-system-information_2.png` | `id` (`uid=0(root)`), `df -h` (`10G` tersedia), dan `du -sh` (`4.0K` per folder) |
+| **C4** | Membaca dan mengubah permission dasar | `labs/04-permission-c4/` | `bukti/03-file-management-permissions_2.png` | Kepemilikan akun jurusan, mode `755` pada folder, dan `BACA-SAYA.txt` (`644`, `255` byte) |
+| **C5** | Menjelaskan hasil perintah yang dijalankan | `labs/05-uji-lintas-akun-c5/` | `bukti/04-uji-lintas-akun-c5_2.png` | `siswa_dkv` dapat membaca `BACA-SAYA.txt` & isi `tkj`, gagal menulis (`Permission denied`), serta `ls -ld` diuraikan |
 
 ## Cara Menjalankan & Memeriksa Ulang
 
 1. **Audit kondisi sistem dan izin:**
 ```bash
-bash skrip/cek-linux-dasar.sh
+bash scripts/audit-permissions.sh
 
 ```
 
 
-2. **Buka detail per tahap:** Baca `README.md` dan `bukti/catatan-praktik.md` di masing-masing subfolder `praktik/01-` hingga `05-`.
+2. **Buka detail per tahap:** Baca `README.md` dan `bukti/catatan-praktik.md` di masing-masing subfolder `labs/01-` hingga `05-`.
 3. **Catatan konsistensi kepemilikan berkas:** Jika berkas di dalam folder jurusan masih tercatat milik `root`, selaraskan secara rekursif (`chown -R`) sesuai akun jurusan sebelum serah terima akhir.
 
 ## Aturan Kontribusi & Dokumentasi
