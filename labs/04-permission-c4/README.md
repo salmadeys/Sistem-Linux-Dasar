@@ -31,24 +31,24 @@ Praktik ini bertujuan menerapkan aturan akses agar pemilik folder dapat mengubah
 
 2. Tetapkan kepemilikan folder jurusan dan atur mode `755`:
 ```bash
-chown -R siswa_tkj:siswa_tkj /srv/lab-bersama/tkj
-chown -R siswa_dkv:siswa_dkv /srv/lab-bersama/dkv
-chown -R siswa_animasi:siswa_animasi /srv/lab-bersama/animasi
-chmod 755 /srv/lab-bersama /srv/lab-bersama/{tkj,dkv,animasi,arsip-bersama}
+   chown -R siswa_tkj:siswa_tkj /srv/lab-bersama/tkj
+   chown -R siswa_dkv:siswa_dkv /srv/lab-bersama/dkv
+   chown -R siswa_animasi:siswa_animasi /srv/lab-bersama/animasi
+   chmod 755 /srv/lab-bersama /srv/lab-bersama/{tkj,dkv,animasi,arsip-bersama}
 
 ```
 
 
 3. Buat `BACA-SAYA.txt`, atur mode `644`, lalu verifikasi ulang:
 ```bash
-cat << 'EOF' > /srv/lab-bersama/BACA-SAYA.txt
-ATURAN FOLDER BERSAMA LAB (TKJ, DKV, ANIMASI)
-1. Simpan file di folder jurusan masing-masing (tkj, dkv, animasi).
-2. Pemilik folder dapat mengubah/menghapus; jurusan lain hanya membaca.
-3. Jangan simpan data pribadi, kata sandi, kunci privat, atau token.
-EOF
-chmod 644 /srv/lab-bersama/BACA-SAYA.txt
-ls -ld /srv/lab-bersama /srv/lab-bersama/{tkj,dkv,animasi} /srv/lab-bersama/BACA-SAYA.txt
+   cat << 'EOF' > /srv/lab-bersama/BACA-SAYA.txt
+   ATURAN FOLDER BERSAMA LAB (TKJ, DKV, ANIMASI)
+   1. Simpan file di folder jurusan masing-masing (tkj, dkv, animasi).
+   2. Pemilik folder dapat mengubah/menghapus; jurusan lain hanya membaca.
+   3. Jangan simpan data pribadi, kata sandi, kunci privat, atau token.
+   EOF
+   chmod 644 /srv/lab-bersama/BACA-SAYA.txt
+   ls -ld /srv/lab-bersama /srv/lab-bersama/{tkj,dkv,animasi} /srv/lab-bersama/BACA-SAYA.txt
 
 ```
 
