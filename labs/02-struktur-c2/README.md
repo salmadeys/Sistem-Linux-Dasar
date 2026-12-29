@@ -22,32 +22,31 @@ Praktik ini bertujuan memisahkan berkas sesuai pemilik jurusannya, menyalin cata
 
 ## Langkah Praktik
 1. Buat folder tujuan dan periksa kondisi sebelum pemindahan:
-   ```bash
+
    mkdir -p /srv/lab-bersama/{tkj,dkv,animasi,arsip-bersama}
    ls -la /srv/lab-bersama /srv/lab-bersama/_kacau_awal
-
 ```
 
 2. Salin berkas umum dan pindahkan berkas per jurusan:
-```bash
-cp /srv/lab-bersama/_kacau_awal/catatan-rapat.txt /srv/lab-bersama/arsip-bersama/
-mv /srv/lab-bersama/_kacau_awal/*tkj* /srv/lab-bersama/tkj/
-mv /srv/lab-bersama/_kacau_awal/*dkv* /srv/lab-bersama/dkv/
-mv /srv/lab-bersama/_kacau_awal/*animasi* /srv/lab-bersama/animasi/
 
+   cp /srv/lab-bersama/_kacau_awal/catatan-rapat.txt /srv/lab-bersama/arsip-bersama/
+   mv /srv/lab-bersama/_kacau_awal/*tkj* /srv/lab-bersama/tkj/
+   mv /srv/lab-bersama/_kacau_awal/*dkv* /srv/lab-bersama/dkv/
+   mv /srv/lab-bersama/_kacau_awal/*animasi* /srv/lab-bersama/animasi/
 ```
 
-
 3. Hapus folder sementara dan verifikasi kondisi akhir:
-```bash
-rm -rf /srv/lab-bersama/_kacau_awal
-ls -la /srv/lab-bersama /srv/lab-bersama/tkj /srv/lab-bersama/dkv /srv/lab-bersama/animasi /srv/lab-bersama/arsip-bersama
 
+   rm -rf /srv/lab-bersama/_kacau_awal
+   ls -la /srv/lab-bersama /srv/lab-bersama/tkj /srv/lab-bersama/dkv /srv/lab-bersama/animasi /srv/lab-bersama/arsip-bersama
 ```
 
 
 
 ## Bukti Tangkapan Layar
+![Bukti Struktur C2 - Bagian 1](./bukti/02-c2-struktur-1_2.png)
+
+![Bukti Struktur C2 - Bagian 2](./bukti/02-c2-struktur-2_2.png)
 
 *Log teks pendamping tersedia di `./bukti/output.txt`.*
 
