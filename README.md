@@ -58,7 +58,7 @@ Sistem-Linux-Dasar/
 │           ├── 04-uji-lintas-akun-c5_2.png
 │           └── catatan-praktik.md
 └── skrip/
-    ├──  setup-lab-bersama.sh
+    ├── setup-lab-bersama.sh
     ├── audit-permissions.sh
     ├── test-cross-account.sh
     ├── cleanup-simulasi.sh
