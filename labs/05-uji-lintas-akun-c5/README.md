@@ -23,14 +23,12 @@ Pengaturan `chown` dan `chmod` belum lengkap tanpa pengujian langsung dari sudut
 1. Jalankan pengujian lintas akun dari `siswa_dkv` ke `tkj`:
    ```bash
    su - siswa_dkv -c "cat /srv/lab-bersama/BACA-SAYA.txt && ls -la /srv/lab-bersama/tkj && touch /srv/lab-bersama/tkj/tes-dkv-gagal.txt"
-
 ```
 
 
 2. Tampilkan metadata folder `tkj` sebagai rujukan penjelasan:
    ```bash
    ls -ld /srv/lab-bersama/tkj
-
 ```
 
 
