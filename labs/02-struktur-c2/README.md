@@ -25,7 +25,7 @@ Praktik ini bertujuan memisahkan berkas sesuai pemilik jurusannya, menyalin cata
 ```bash
    mkdir -p /srv/lab-bersama/{tkj,dkv,animasi,arsip-bersama}
    ls -la /srv/lab-bersama /srv/lab-bersama/_kacau_awal
-
+```
 
 
 2. Salin berkas umum dan pindahkan berkas per jurusan:
@@ -34,7 +34,7 @@ Praktik ini bertujuan memisahkan berkas sesuai pemilik jurusannya, menyalin cata
    mv /srv/lab-bersama/_kacau_awal/*tkj* /srv/lab-bersama/tkj/
    mv /srv/lab-bersama/_kacau_awal/*dkv* /srv/lab-bersama/dkv/
    mv /srv/lab-bersama/_kacau_awal/*animasi* /srv/lab-bersama/animasi/
-
+```
 
 
 3. Hapus folder sementara dan verifikasi kondisi akhir:
