@@ -55,7 +55,7 @@ ls -ld /srv/lab-bersama /srv/lab-bersama/{tkj,dkv,animasi} /srv/lab-bersama/BACA
 
 
 ## Bukti Tangkapan Layar
-
+![Bukti Kepemilikan, chmod, dan BACA-SAYA.txt C4](./bukti/03-file-management-permissions_2.png)
 *Log teks pendamping tersedia di `./bukti/output.txt`.*
 
 ## Pembacaan Keluaran & Keputusan
