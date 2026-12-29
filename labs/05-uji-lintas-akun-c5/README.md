@@ -26,6 +26,7 @@ Pengaturan `chown` dan `chmod` belum lengkap tanpa pengujian langsung dari sudut
 
 ```
 
+
 2. Tampilkan metadata folder `tkj` sebagai rujukan penjelasan:
    ```bash
    ls -ld /srv/lab-bersama/tkj
