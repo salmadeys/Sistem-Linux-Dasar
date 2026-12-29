@@ -32,16 +32,16 @@ Sebelum memindahkan atau mengubah hak akses berkas lintas jurusan, langkah awal 
 ```
 
 2. Pindah ke direktori target, lalu verifikasi lokasi dan isinya:
-```bash
-cd /srv/lab-bersama/_kacau_awal && pwd && ls -la
+   ```bash
+   cd /srv/lab-bersama/_kacau_awal && pwd && ls -la
 
 ```
 
 
 
 ## Bukti Tangkapan Layar
-
-*Log teks pendamping tersedia di `./bukti/output.txt`.*
+!(bukti/02-c1-navigasi_2.png)
+*Log teks pendamping tersedia di `./bukti/catatan-praktik.md`.*
 
 ## Pembacaan Keluaran & Keputusan
 
