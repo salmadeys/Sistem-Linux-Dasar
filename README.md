@@ -1,4 +1,3 @@
-```markdown
 # Sistem-Linux-Dasar
 
 Dokumentasi teknis dan bukti praktik **LINUX-01 · Mengoperasikan Sistem Linux Dasar** dengan studi kasus penataan folder bersama lab komputer (`/srv/lab-bersama`) untuk jurusan **TKJ**, **DKV**, dan **Animasi** pada sesi `root` di mesin virtual (`SALMAtjkt2`), disusun mengikuti pola repositori bukti **LINUX-02** (`Pengelolaan-User-Akses-Linux`).
