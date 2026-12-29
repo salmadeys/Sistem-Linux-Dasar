@@ -28,19 +28,19 @@ Sebelum memindahkan atau mengubah hak akses berkas lintas jurusan, langkah awal 
          /srv/lab-bersama/_kacau_awal/poster-dkv-final2.png \
          /srv/lab-bersama/_kacau_awal/scene-animasi-rev.blend \
          /srv/lab-bersama/_kacau_awal/catatan-rapat.txt
-
 ```
+
 
 2. Pindah ke direktori target, lalu verifikasi lokasi dan isinya:
    ```bash
    cd /srv/lab-bersama/_kacau_awal && pwd && ls -la
-
 ```
 
 
 
+
 ## Bukti Tangkapan Layar
-!(bukti/02-c1-navigasi_2.png)
+![Bukti Navigasi C1](./labs/01-navigasi-c1/bukti/02-c1-navigasi_2.png)
 *Log teks pendamping tersedia di `./bukti/catatan-praktik.md`.*
 
 ## Pembacaan Keluaran & Keputusan
